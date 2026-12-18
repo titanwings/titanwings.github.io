@@ -1,6 +1,6 @@
-# 鹈鹕的海岸单车 · Pelican Promenade
+# titanwings.github.io 子页面集合
 
-纯程序化 Three.js 3D 互动场景：一只骑复古海滨自行车的鹈鹕。
+- 根路径 `/`：子页面导航首页
+- `/pelican/`：鹈鹕的海岸单车（Three.js 纯程序化 3D 场景）
 
-- 在线预览：https://titanwings.github.io/
-- 本地直接双击 `index.html` 也可运行（需联网从 jsDelivr 加载 Three.js）。
+新增子页面时，在根目录新建 `<name>/index.html` 并推送到 `main` 分支即可通过 `https://titanwings.github.io/<name>/` 访问，并在根 `index.html` 列表中添加链接。
